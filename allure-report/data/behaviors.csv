@@ -1,0 +1,6 @@
+"BROKEN","EPIC","FAILED","FEATURE","PASSED","SKIPPED","STORY","UNKNOWN"
+"0","","0","Taxi Tariff Ordering","3","5","Заказ тарифа Такси","0"
+"0","","0","Preparing Taxi Order","2","2","Подготовка к заказу такси","0"
+"0","","0","Route Rendering","1","0","Отрисовка маршрута","0"
+"0","","0","Route Selection Block","1","1","Отрисовка блока с выбором маршрута","0"
+"0","","0","Full Taxi Flow","0","1","Сценарий заказа тарифа Такси","0"
